@@ -1,6 +1,6 @@
 ### Saugat Bastola
 
-Co-founder of [EK Ra Sunya Inc](https://ekrasunya.com), Gen Alpha Academy and [Novus Creation](https://novuscreation.com), in Nepal. I still write a lot of the code.
+Co-founder of [EK Ra Sunya Inc](https://ekrasunya.com), [Gen Alpha](https://genalpha.com.np) and [Novus Creation](https://novuscreation.com), in Nepal. I still write a lot of the code.
 
 #### EK Ra Sunya Inc
 
@@ -12,6 +12,10 @@ A software company in Lalitpur. We build custom software for education, admissio
 | [EK Cloud](https://ekrasunya.cloud) | Domains, hosting and VPS, provisioned and billed from one dashboard |
 | [EK Message](https://ekmessage.com) | Bulk SMS, OTPs and transactional alerts through a messaging API |
 | [EK CRM](https://crm.ekrasunya.com) | Leads, deals and commission, with WhatsApp-first lead capture |
+
+#### Gen Alpha
+
+Recruitment, consulting and training under one roof. We run hiring as an outsourced department, set up operations with AI and automation, and train teams through Gen Alpha Academy, in person or live online.
 
 #### Novus Creation
 
@@ -30,4 +34,4 @@ TypeScript, Next.js and React on the web. Flutter for mobile. Python and Laravel
 
 #### Get in touch
 
-[ekrasunya.com](https://ekrasunya.com) · [novuscreation.com](https://novuscreation.com)
+[ekrasunya.com](https://ekrasunya.com) · [genalpha.com.np](https://genalpha.com.np) · [novuscreation.com](https://novuscreation.com)
